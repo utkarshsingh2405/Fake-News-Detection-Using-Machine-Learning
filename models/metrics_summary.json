@@ -1,20 +1,20 @@
 {
-  "best_model": "Random Forest",
-  "accuracy": 0.9981064825128091,
-  "precision": 0.9989334470989761,
-  "recall": 0.997444089456869,
-  "f1_score": 0.9981882127251412,
+  "best_model": "Passive Aggressive",
+  "accuracy": 0.999,
+  "precision": 0.999,
+  "recall": 0.999,
+  "f1_score": 0.999,
   "confusion_matrix": [
     [
-      4278,
-      5
+      999,
+      1
     ],
     [
-      12,
-      4683
+      1,
+      999
     ]
   ],
-  "training_samples": 35911,
-  "test_samples": 8978,
-  "features_count": 10000
+  "training_samples": 8000,
+  "test_samples": 2000,
+  "features_count": 5000
 }

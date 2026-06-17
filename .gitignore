@@ -1,1 +1,8 @@
 "tempCodeRunnerFile.py" 
+venv/
+__pycache__/
+*.pyc
+instance/
+*.db
+*.sqlite3
+data/*.csv

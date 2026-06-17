@@ -1,0 +1,25 @@
+{
+  "model_type": "LogisticRegression",
+  "max_features": 5000,
+  "ngram_range": [
+    1,
+    2
+  ],
+  "training_samples": 8000,
+  "test_samples": 2000,
+  "accuracy": 0.9945,
+  "precision": 0.995987963891675,
+  "recall": 0.993,
+  "f1_score": 0.9944917376064095,
+  "roc_auc": 0.999757,
+  "confusion_matrix": [
+    [
+      996,
+      4
+    ],
+    [
+      7,
+      993
+    ]
+  ]
+}
